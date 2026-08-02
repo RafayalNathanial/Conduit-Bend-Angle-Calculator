@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Name>Rafayal Bend Counter</Name>
+    <Assembly>C:\RafayalRevitAddin\RafayalTools.dll</Assembly>
+    <AddInId>2C1E7C4F-6B3A-4E9A-9D3B-1A2B3C4D5E6F</AddInId>
+    <FullClassName>RafayalTools.BendCounterCommand</FullClassName>
+    <VendorId>RFYL</VendorId>
+    <VendorDescription>Rafayal</VendorDescription>
+  </AddIn>
+</RevitAddIns>

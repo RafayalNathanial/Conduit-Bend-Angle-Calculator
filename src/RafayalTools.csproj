@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!--
+      Revit 2025 and 2026/2027 run on .NET 8.
+      If you are building for Revit 2024 or older, change this to:
+      <TargetFramework>net48</TargetFramework>
+      and remove the <UseWindowsForms> line below.
+    -->
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>false</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>RafayalTools</AssemblyName>
+    <RootNamespace>RafayalTools</RootNamespace>
+
+    <!-- Prevents VS from copying Revit's own DLLs into your output folder -->
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+      EDIT THESE TWO PATHS to match where Revit is installed on your PC.
+      Typical default install location shown below.
+    -->
+    <Reference Include="RevitAPI">
+      <HintPath>C:\Program Files\Autodesk\Revit 2027\RevitAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="RevitAPIUI">
+      <HintPath>C:\Program Files\Autodesk\Revit 2027\RevitAPIUI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
